@@ -1,0 +1,17 @@
+model:
+  id: black-forest-labs/FLUX.1-dev
+  dtype: bfloat16
+
+generation:
+  prompt: "a red lizard against a blue background"
+  prompt2: "a blue fish against a red background"
+  pattern: hex
+  steps: 28
+  guidance_scale: 3.5
+  height: 1024
+  width: 1024
+  seeds: [42, 123, 456, 789]
+
+output:
+  dir: output_hex/
+  tile_repeats: 3

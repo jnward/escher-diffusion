@@ -1,0 +1,18 @@
+model:
+  id: black-forest-labs/FLUX.1-dev
+  dtype: bfloat16
+
+generation:
+  prompt: "The white silhouette of a circle against a totally black background. Black and white only. Boolean image mask. Binary black and white."
+  prompt2: "The black silhouette of a star against a totally white background. Black and white only. Boolean image mask. Binary black and white."
+  negative_prompt: "grayscale, gray, gradient, blurry, soft edges, gray background, drop shadow, depth, gradient, zoomed in, crop"
+  pattern: square
+  steps: 56
+  guidance_scale: 3.5
+  height: 256
+  width: 256
+  seeds: [1,2,3,4]
+
+output:
+  dir: output_bw/
+  tile_repeats: 3
